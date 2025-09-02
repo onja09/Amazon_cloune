@@ -1,0 +1,55 @@
+@font-face {
+  font-family: 'Roboto';
+  src: url('/public/static/Roboto_Condensed-SemiBold.ttf') format('ttf');
+}
+
+/* @font-face {
+  font-family: 'kanit';
+  src: url('/src/font/Kanit-Black.ttf') format('ttf');
+} */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .headerHover {
+    @apply px-2 h-[80%] flex items-center border border-transparent hover:border-white cursor-pointer duration-100;
+  }
+
+  .footerHover {
+    @apply text-sm tracking-wide pb-1 hover:underline duration-500 cursor-pointer;
+  }
+
+  .footerBottomTitle {
+    @apply w-24 font-semibold text-[12px] group-hover:underline text-[#DDD] leading-[14px] mb-[2px];
+  }
+
+  .footerBottomText {
+    @apply w-24 tracking-tight text-[12px] text-[#999] group-hover:underline leading-[14px];
+  }
+
+  .productLi {
+    @apply w-full text-gray-600 hover:text-black text-sm font-medium border-b-[1px] border-b-gray-400 hover:border-b-gray-700 flex items-center justify-end gap-2 hover:cursor-pointer duration-300
+  }
+
+  .inputField {
+    @apply w-full py-1 px-2 text-base rounded-sm outline-none bg-transparent border border-zinc-400 focus-within:border-[#e77600] focus-within:shadow-amazonInput duration-100;
+  }
+
+  .btn-primary {
+    @apply w-full font-medium text-base bg-gradient-to-t to-[#f0c14b] from-[#f7dfa5] hover:bg-gradient-to-b border-[1px] border-zinc-400 active:shadow-amazonInput duration-200 py-1.5 rounded-md;
+  }
+
+  .btn-primary:disabled {
+    @apply opacity-60 cursor-not-allowed;
+  }
+
+  .errorText {
+    @apply text-amazon_red text-xs italic font-semibold tracking-wide;
+  }
+
+  .footer-link {
+    @apply text-xs text-blue-600 hover:text-orange-600 hover:underline underline-offset-2 cursor-pointer duration-200;
+  }
+
+}

@@ -1,0 +1,96 @@
+body{
+  overflow-x: hidden;
+}
+.ulnav li:hover{
+  background-color: #050505;
+  color: #ffff00;
+  /* color: #ffff0094; */ 
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+.app{
+  position: relative;
+  top: 0;
+  right: 0;
+}
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+  /* box-shadow: 5px 5px 25px  rgb(208, 206, 206); */
+}
+.Details{
+  box-shadow: none;
+}
+.Details:hover{
+  box-shadow: none;
+}
+.leaflet-container:hover {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+  /* box-shadow: 5px 5px 35px  rgb(196, 194, 194); */
+}
+.listeCarte li{
+  border-radius: 15px;
+  color:#050505
+}
+.listeCarte li:hover {
+  color: #37370f ;
+  transition: all 0.5s ease-in-out;
+  transform-origin: right;
+}
+.activeCarte{
+  font-weight: bolder;
+  background-color: #ffff00;
+  transform-origin: left;
+  box-shadow: 0px 0px 10px  rgb(57, 56, 56);
+  transition:  font-weight 0.8s ease-in-out;
+}
+
+.pagination{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  gap: 15px;
+  color: #ffffff;
+}
+.pageactive{
+  display: flex;
+  justify-items: center;
+  justify-content: center;
+  border: solid #ffff00 2px;
+  color: #ffff00;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.previous.disabled{
+  color: #c2c2c2;
+
+}
+.next.disabled{
+  color: #c2c2c2;
+  cursor: default;
+}
+.leaflet-routing-alternatives-container{
+  display: none;
+}
+.retour{
+  
+  border-radius: 5px;
+  box-shadow: 0px 0px 8px #f5faff;
+
+  
+}
+/* pagination partenaire */
+.pagination{
+margin-top: 30px;
+
+}
