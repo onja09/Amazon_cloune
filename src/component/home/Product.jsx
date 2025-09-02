@@ -43,7 +43,7 @@ function Product() {
                         <div className=' group bg-white w-[320px] h-auto border-[1px] border-gray-200 py-6 z-30 hover:border-transparent shadow-none hover:shadow-testShadow duration-200 relative flex flex-col gap-3'>
                             <span className='text-xs font-semibold capitalize italic text-gray-500 absolute top-2 right-2 '>{item.category}</span>
                             <div className='w-full h-auto flex justify-center relative'>
-                                <img className='w-60 h-64' src={process.env.PUBLIC_URL + item.img} alt="image" />
+                                <img className='w-60 h-64' src={item.img} alt="image" />
                                 <ul className='z-10 w-full h-36 bg-gray-100 absolute -bottom-[160px] group-hover:bottom-0 duration-700 flex flex-col items-end justify-center gap-2 px-2'>
                                     <li className='productLi'>Compare
                                         <span>

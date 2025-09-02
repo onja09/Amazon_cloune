@@ -27,7 +27,7 @@ function Cart() {
                                 <div key={item.id} className='w-full border-b-[1px] border-b-gray-300 py-4 md:px-4 flex items-center justify-center md:justify-between gap-6'>
                                     <div className='w-full flex items-center flex-col sml:flex-row gap-6'>
                                         <div className='w-[300px]'>
-                                            <img className='w-[300px] h-[300px] object-contain' src={process.env.PUBLIC_URL + item.img} alt="photo" />
+                                            <img className='w-[300px] h-[300px] object-contain' src={item.img} alt="photo" />
                                         </div>
                                         <div className='w-4/5 lgl:w-3/5'>
                                             <h2 className='font-semibold text-lg'>{item.titre}</h2>

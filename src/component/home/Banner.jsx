@@ -86,7 +86,7 @@ function Banner() {
                         bannerItem.map((item) => (
 
                             <div className='relative'>
-                                <img className='w-full h-[390px] sml:h-[480px] md:h-[500px] lg:h-[550px] lgl:h-[650px] xl:h-[700px]' src={process.env.PUBLIC_URL + item.img} alt="" />
+                                <img className='w-full h-[390px] sml:h-[480px] md:h-[500px] lg:h-[550px] lgl:h-[650px] xl:h-[700px]' src={item.img} alt="" />
                                 <div className="absolute top-0 left-0 w-full h-screen bg-gradient-to-b from-[#ffffff30] via-[#ffffffa8] to-gray-100">
                                     <div className='absolute top-[2%] left-[30px] md:top-[5%] md:left-[40px] lg:top-[10%] lg:left-[60px] w-[200px] md:w-[250px] p-6'>
                                         <h2 className='text-center text-[1.5em] sml:text-[2em] font-bold py-2 text-amazon_blue bg-amazon_yellow'>{item.promBtn}</h2>
