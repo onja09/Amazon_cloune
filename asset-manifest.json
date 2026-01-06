@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Amazon_cloune/static/css/main.75cf71d1.css",
+    "main.js": "/Amazon_cloune/static/js/main.20bf5f5b.js",
+    "static/js/787.084ea5a8.chunk.js": "/Amazon_cloune/static/js/787.084ea5a8.chunk.js",
+    "static/media/Roboto_Condensed-SemiBold.ttf": "/Amazon_cloune/static/media/Roboto_Condensed-SemiBold.f4d035020a6352e3416f.ttf",
+    "index.html": "/Amazon_cloune/index.html",
+    "main.75cf71d1.css.map": "/Amazon_cloune/static/css/main.75cf71d1.css.map",
+    "main.20bf5f5b.js.map": "/Amazon_cloune/static/js/main.20bf5f5b.js.map",
+    "787.084ea5a8.chunk.js.map": "/Amazon_cloune/static/js/787.084ea5a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.75cf71d1.css",
+    "static/js/main.20bf5f5b.js"
+  ]
+}
